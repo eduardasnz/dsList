@@ -5,13 +5,13 @@ import jakarta.persistence.*;
 import java.util.Objects;
 
 @Entity
-@Table(name = "tb_games")
+@Table(name = "tb_game")
 public class Game {
 
   @Id
   @GeneratedValue(strategy = GenerationType.IDENTITY)
   private Long id;
-  private String name;
+  private String title;
 
   @Column(name = "game_year")
   private Integer year;
@@ -28,10 +28,10 @@ public class Game {
 
   public Game(){}
 
-  public Game(Long id, String name, Integer year, String genre, String platforms, double score, String imgUrl,
+  public Game(Long id, String title, Integer year, String genre, String platforms, double score, String imgUrl,
     String shortDescription, String longDescription) {
       this.id = id;
-      this.name = name;
+      this.title = title;
       this.year = year;
       this.genre = genre;
       this.platforms = platforms;
@@ -49,10 +49,10 @@ public class Game {
   }
 
   public String getName() {
-    return name;
+    return title;
   }
-  public void setName(String name) {
-    this.name = name;
+  public void setName(String title) {
+    this.title = title;
   }
 
   public Integer getYear() {

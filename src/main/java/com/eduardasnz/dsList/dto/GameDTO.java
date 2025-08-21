@@ -20,7 +20,6 @@ public class GameDTO {
   public GameDTO(Game game) {
     BeanUtils.copyProperties(game, this);
   }
-
   public Long getId() {
     return id;
   }
